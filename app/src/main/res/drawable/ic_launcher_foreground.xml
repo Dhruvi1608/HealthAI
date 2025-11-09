@@ -1,0 +1,102 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Heart shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72
+            L44,62
+            C38,56.5 34,52.5 34,47.5
+            C34,43.5 37,40.5 41,40.5
+            C43,40.5 45,41.5 46,43
+            L54,51.5
+            L62,43
+            C63,41.5 65,40.5 67,40.5
+            C71,40.5 74,43.5 74,47.5
+            C74,52.5 70,56.5 64,62
+            L54,72 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Pulse/heartbeat line through the heart -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 40,54 L 44,54 L 47,48 L 50,60 L 53,54 L 58,54 L 61,48 L 64,60 L 68,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#4ADE80"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- AI Circuit nodes - top left (circle as path) -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M 38,33 A 2,2 0 1,1 38,37 A 2,2 0 1,1 38,33 Z" />
+
+    <!-- AI Circuit nodes - top right (circle as path) -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M 70,33 A 2,2 0 1,1 70,37 A 2,2 0 1,1 70,33 Z" />
+
+    <!-- AI Circuit nodes - bottom left (circle as path) -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M 42,66 A 2,2 0 1,1 42,70 A 2,2 0 1,1 42,66 Z" />
+
+    <!-- AI Circuit nodes - bottom right (circle as path) -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M 66,66 A 2,2 0 1,1 66,70 A 2,2 0 1,1 66,66 Z" />
+
+    <!-- Circuit lines connecting to heart - top left -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 38,35 L 42,40"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4ADE80"
+        android:strokeLineCap="round" />
+
+    <!-- Circuit lines connecting to heart - top right -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 70,35 L 66,40"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4ADE80"
+        android:strokeLineCap="round" />
+
+    <!-- Circuit lines connecting to heart - bottom left -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 42,68 L 46,64"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4ADE80"
+        android:strokeLineCap="round" />
+
+    <!-- Circuit lines connecting to heart - bottom right -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 66,68 L 62,64"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4ADE80"
+        android:strokeLineCap="round" />
+
+    <!-- Plus symbol (medical cross) - top of heart -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54,32 L 54,38"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 51,35 L 57,35"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>
