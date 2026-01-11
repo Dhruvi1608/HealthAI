@@ -308,6 +308,12 @@ advice.**
 ❌ Ignoring worsening symptoms
 ❌ Self-prescribing medications
 
+###  Cardiac Risk Score Predictor (My Contribution)
+* *Risk Assessment:* Integrated a professional-grade cardiac risk calculator to predict heart disease probability.
+* *Health Parameters:* Analyzes key factors like age, cholesterol levels, blood pressure, and smoking habits.
+* *Instant Results:* Provides real-time feedback and risk scoring based on medical algorithms.
+* *User Awareness:* Helping users understand their heart health and take preventive measures early.
+
 ## 📞 Support & Contact
 
 ### Get Help
